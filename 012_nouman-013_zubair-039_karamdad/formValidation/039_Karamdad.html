@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Farm Consultation Form | Karamdad | AgriAI
+  </title>
+  <link href="039_Karamdad.css" rel="stylesheet"/>
+  <script defer="" src="039_Karamdad.js">
+  </script>
+ </head>
+ <body>
+  <main class="validation-page">
+   <a class="back-link" href="../index.html">
+    &larr; Back to AgriAI
+   </a>
+   <section class="form-card">
+    <div class="form-heading">
+     <span class="eyebrow">
+      AgriAI Crop Assistant
+     </span>
+     <h1>
+      Farm Consultation Request
+     </h1>
+    
+      Share your farm and crop details so we can prepare relevant general guidance.
+     </p>
+    </div>
+    <form id="consultationForm" novalidate="">
+     <div class="field-group" data-field="fullName">
+      <label for="fullName">
+       Full name
+       <span>
+        *
+       </span>
+      </label>
+      <input autocomplete="name" id="fullName" name="fullName" placeholder="e.g. Ali Ahmed" type="text"/>
+      <small class="error-message" id="fullNameError">
+      </small>
+     </div>
+     <div class="field-group" data-field="email">
+      <label for="email">
+       Email address
+       <span>
+        *
+       </span>
+      </label>
+      <input autocomplete="email" id="email" name="email" placeholder="name@example.com" type="text"/>
+      <small class="error-message" id="emailError">
+      </small>
+     </div>
+     <div class="field-group" data-field="phone">
+      <label for="phone">
+       Phone number
+       <span>
+        *
+       </span>
+      </label>
+      <input autocomplete="tel" id="phone" inputmode="tel" name="phone" placeholder="03XXXXXXXXX" type="text"/>
+      <small class="hint">
+       Enter an 11-digit Pakistani mobile number starting with 03.
+      </small>
+      <small class="error-message" id="phoneError">
+      </small>
+     </div>
+     <div class="field-group" data-field="farmArea">
+      <label for="farmArea">
+       Farm area (acres)
+       <span>
+        *
+       </span>
+      </label>
+      <input id="farmArea" max="10000" min="0.1" name="farmArea" placeholder="e.g. 5" step="0.1" type="number"/>
+      <small class="error-message" id="farmAreaError">
+      </small>
+     </div>
+     <div class="field-group" data-field="crop">
+      <label for="crop">
+       Crop requiring guidance
+       <span>
+        *
+       </span>
+      </label>
+      <select id="crop" name="crop">
+       <option value="">
+        Select a crop
+       </option>
+       <option value="Wheat">
+        Wheat
+       </option>
+       <option value="Rice">
+        Rice
+       </option>
+       <option value="Maize">
+        Maize
+       </option>
+       <option value="Cotton">
+        Cotton
+       </option>
+       <option value="Sugarcane">
+        Sugarcane
+       </option>
+       <option value="Aloe Vera">
+        Aloe Vera
+       </option>
+       <option value="Other">
+        Other
+       </option>
+      </select>
+      <small class="error-message" id="cropError">
+      </small>
+     </div>
+     <fieldset class="field-group radio-group" data-field="farmingType">
+      <legend>
+       Farming method
+       <span>
+        *
+       </span>
+      </legend>
+      <label>
+       <input name="farmingType" type="radio" value="Traditional"/>
+       Traditional
+      </label>
+      <label>
+       <input name="farmingType" type="radio" value="Modern"/>
+       Modern
+      </label>
+      <label>
+       <input name="farmingType" type="radio" value="Organic"/>
+       Organic
+      </label>
+      <small class="error-message" id="farmingTypeError">
+      </small>
+     </fieldset>
+     <div class="field-group check-group" data-field="agreement">
+      <label class="checkbox-label" for="agreement">
+       <input id="agreement" name="agreement" type="checkbox"/>
+       I confirm that the information provided is correct.
+       <span>
+        *
+       </span>
+      </label>
+      <small class="error-message" id="agreementError">
+      </small>
+     </div>
+     <div class="form-actions">
+      <button type="submit">
+       Submit Request
+      </button>
+      <button class="reset-button" type="reset">
+       Clear Form
+      </button>
+     </div>
+     <p aria-live="polite" class="form-message" id="formMessage" role="status">
+     </p>
+    
+    </form>
+   </section>
+  </main>
+ </body>
+</html>

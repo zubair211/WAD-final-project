@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Register | AgriAI
+  </title>
+  <link href="../../index.css" rel="stylesheet"/>
+  <script defer="" src="../../index.js">
+  </script>
+ </head>
+ <body>
+  <div data-site-header="">
+  </div>
+  <main class="page-shell">
+   <form class="form-stack" onsubmit="event.preventDefault();alert('Registration is a front-end demo.');">
+    <h1>
+     Create your account
+    </h1>
+    <label for="first">
+     First name
+    </label>
+    <input id="first" required=""/>
+    <label for="last">
+     Last name
+    </label>
+    <input id="last" required=""/>
+    <label for="email">
+     Email
+    </label>
+    <input id="email" required="" type="email"/>
+    <label for="phone">
+     Phone number
+    </label>
+    <input id="phone" required="" type="tel"/>
+    <label for="country">
+     Country
+    </label>
+    <select id="country" required="">
+     <option value="">
+      Select country
+     </option>
+     <option>
+      Pakistan
+     </option>
+     <option>
+      India
+     </option>
+     <option>
+      Other
+     </option>
+    </select>
+    <label for="password">
+     Password
+    </label>
+    <input id="password" required="" type="password"/>
+    <button class="primary-link">
+     Register
+    </button>
+   </form>
+  </main>
+  <div data-site-footer="">
+  </div>
+ </body>
+</html>

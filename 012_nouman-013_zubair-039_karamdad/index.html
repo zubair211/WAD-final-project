@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   AgriAI Crop Assistant
+  </title>
+  <link href="index.css" rel="stylesheet"/>
+  <script defer="" src="index.js"></script>
+  <script defer="" src="js/home.js"></script>
+ </head>
+ <body>
+  <div data-site-header=""></div>
+  <main class="page-shell">
+   <section class="hero">
+    <div>
+     <h1>
+      Grow Healthier Crops with AgriAI
+     </h1>
+     <p>
+      Your smart farming assistant for crop guidance, crop-health awareness and better farming decisions.
+     </p>
+     <a class="primary-link" href="pages/html/cropassistance.html">
+      Get Crop Assistance
+     </a>
+    </div>
+    <img alt="Green crops growing in a farm" data-src="assets/images/img2.JPG.jpeg"/>
+   </section>
+   <section>
+    <div class="section-heading">
+     <h2>
+      Crop Knowledge Library
+     </h2>
+     <p>
+      Search, filter and sort  crop guides.
+     </p>
+    </div>
+    <div class="toolbar">
+     <input aria-label="Search crop guides" id="cropSearch" placeholder="Search crop or problem..." type="search"/>
+     <div class="category-filters" id="categoryFilters">
+      <button class="filter-btn active" data-category="All">
+       All
+      </button>
+      <button class="filter-btn" data-category="Food">
+       Food crops
+      </button>
+      <button class="filter-btn" data-category="Cash">
+       Cash crops
+      </button>
+      <button class="filter-btn" data-category="Medicinal">
+       Medicinal crops
+      </button>
+     </div>
+     <select aria-label="Sort crop guides" id="cropSort">
+      <option value="name-asc">
+       Name: A to Z
+      </option>
+      <option value="name-desc">
+       Name: Z to A
+      </option>
+      <option value="days-asc">
+       Growing period: Low to High
+      </option>
+      <option value="days-desc">
+       Growing period: High to Low
+      </option>
+     </select>
+    </div>
+    <div aria-live="polite" class="card-grid" id="cropGrid">
+    </div>
+    <div class="summary-panel" id="cropSummary">
+     Shortlist: 0 crops selected.
+    </div>
+   </section>
+   <section>
+    <div class="section-heading">
+     <h2>
+      Farming in Focus
+     </h2>
+     <p>
+      Explore our agriculture showcase. Images load as you scroll.
+     </p>
+    </div>
+    <div class="showcase-grid">
+     <img alt="Farm field" data-src="assets/images/farm.png"/>
+     <img alt="Agricultural field" data-src="assets/images/farm.jfif.jpeg"/>
+     <img alt="Crop plants" data-src="assets/images/pic1.avif"/>
+    </div>
+   </section>
+  </main>
+  <div data-site-footer="">
+  </div>
+ </body>
+</html>

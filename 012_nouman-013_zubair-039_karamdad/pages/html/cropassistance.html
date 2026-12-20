@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Get AI-assisted crop health guidance using a crop photo and your description." />
+  <title>AI Crop Assistant | AgriAI</title>
+  <link rel="stylesheet" href="../../index.css" />
+  <link rel="stylesheet" href="../../css/cropassistance.css" />
+  <script defer src="../../index.js"></script>
+  <script defer src="../../js/cropassistance.js"></script>
+</head>
+<body>
+  <div data-site-header></div>
+  <main class="page-shell assistant-page">
+    <section class="assistant-intro">
+      <span class="eyebrow">SMART FARMING • AI ASSISTANCE</span>
+      <h1>Let's help your crops grow healthier.</h1>
+      <p>Describe what you see, add a photo of the affected plant, and get practical guidance from AgriAI.</p>
+      <div class="assistant-highlights">
+        <span>✓ Text + image analysis</span>
+        <span>✓ Crop-aware guidance</span>
+        <span>✓ Easy-to-follow suggestions</span>
+      </div>
+    </section>
+
+    <div class="assistant-layout">
+      <section class="assistant-card input-card">
+        <div class="card-heading">
+          <div>
+            <span class="step-label">YOUR FIELD DETAILS</span>
+            <h2>What is happening to your crop?</h2>
+          </div>
+          <span class="leaf-mark" aria-hidden="true">✳</span>
+        </div>
+
+        <form id="cropForm" class="assistant-form">
+          <div class="field-group">
+            <label for="cropType">Crop type <span class="required-mark">*</span></label>
+            <select id="cropType" name="cropType" required>
+              <option value="">Select the crop</option>
+              <option>Wheat</option><option>Rice</option><option>Maize</option>
+              <option>Cotton</option><option>Sugarcane</option><option>Aloe Vera</option>
+              <option>Tomato</option><option>Potato</option><option>Other / Not sure</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="symptoms">Describe the problem</label>
+            <textarea id="symptoms" name="symptoms" rows="5" placeholder="For example: yellow patches are appearing on older leaves and some plants are growing slowly..."></textarea>
+            <small>Include when the problem started and which part of the plant is affected, if known.</small>
+          </div>
+
+          <div class="field-group">
+            <label for="fieldImage">Upload a crop photo <span class="optional-label">Optional</span></label>
+            <label class="upload-zone" for="fieldImage" id="uploadZone">
+              <span class="upload-icon" aria-hidden="true">＋</span>
+              <strong>Choose an image or drag it here</strong>
+              <span>JPG, PNG or WEBP • Maximum 5 MB</span>
+              <input accept="image/jpeg,image/png,image/webp" id="fieldImage" name="fieldImage" type="file" />
+            </label>
+            <div class="image-preview hidden" id="imagePreviewWrap">
+              <img id="imagePreview" alt="Selected crop image preview" />
+              <div class="preview-details"><strong id="imageName"></strong><span id="imageSize"></span></div>
+              <button type="button" class="remove-image" id="removeImage">Remove image</button>
+            </div>
+          </div>
+
+          <div class="field-group optional-fields">
+            <label for="location">Location <span class="optional-label">Optional</span></label>
+            <input id="location" name="location" type="text" placeholder="e.g. Faisalabad, Punjab" />
+          </div>
+
+          <button class="analyze-button" id="submitButton" type="submit">
+            <span>Analyze my crop</span><span aria-hidden="true">→</span>
+          </button>
+          <p class="privacy-note">Your image is sent for analysis when you submit this form. Do not upload personal or sensitive images.</p>
+        </form>
+      </section>
+
+      <section class="assistant-card response-card" aria-live="polite">
+        <div class="response-topline">
+          <span class="step-label">YOUR AI FIELD REPORT</span>
+          <span class="ai-status"><span></span> AI assistant</span>
+        </div>
+        <div id="guidance" class="response-content">
+          <div class="empty-illustration" aria-hidden="true">🌱</div>
+          <h2>Your crop report will appear here.</h2>
+          <p>Choose a crop, describe the symptoms, and optionally upload a clear photo of the affected plant.</p>
+          <div class="tip-box"><strong>Photo tip</strong><br />Take a close, well-lit photo of the affected leaf or plant. Include the whole plant too if possible.</div>
+        </div>
+        <div class="response-disclaimer">AgriAI provides AI-generated guidance, not a confirmed laboratory diagnosis. Verify disease and treatment decisions with a qualified local agriculture expert.</div>
+      </section>
+    </div>
+  </main>
+  <div data-site-footer></div>
+</body>
+</html>
